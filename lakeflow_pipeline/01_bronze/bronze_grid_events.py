@@ -1,5 +1,7 @@
 from pyspark import pipelines as dp
 
+import utils.transport
+import utils.session
 @dp.table(name="electrical_grid.01_bronze.bronze_grid_events", comment="Raw grid_events")
 def bronze_grid_events():
     return (
